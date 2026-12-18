@@ -661,7 +661,7 @@ const recipes=[
     "category": "Полдник",
     "slot": "Полдник",
     "time": 20,
-    "photo": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=900",
+    "photo": "https://24tv.ua/resources/photos/news/202410/2660492.jpg?fit=cover&h=730&output=webp&q=90&v=1728630455000&w=1300",
     "ingredients": [
       "1 морковь",
       "1 яйцо",
