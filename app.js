@@ -1823,7 +1823,7 @@ const recipes=[
       "Обед"
     ],
     "time": 35,
-    "photo": "https://24tv.ua/resources/photos/news/202111/1800361_15373372.jpg?202111104459=&fit=cover%27&h=878&output=webp&w=1262",
+    "photo": "https://static.elementaree.ru/004403/thumb_m/a1b715b0b3cd2299b5d46940f105570e.jpg",
     "ingredients": [
       "400 г фарша индейки",
       "1 яйцо",
