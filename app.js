@@ -101,4 +101,4 @@ $('#randomBtn').addEventListener('click',()=>{
 let week=safeGet(STORAGE_KEY,null);
 if(!isValidWeek(week)) week=makeWeek();
 render();
-if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(e=>console.warn('Service worker:',e));
+if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).catch(e=>console.warn('Service worker:',e));
