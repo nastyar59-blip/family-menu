@@ -2179,7 +2179,7 @@ const recipes=[
       "Супы",
       "Быстро до 20 минут"
     ],
-    "photo": "https://images.pexels.com/photos/34326231/pexels-photo-34326231.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "photo": "https://images.pexels.com/photos/10977258/pexels-photo-10977258.jpeg?auto=compress&cs=tinysrgb&w=900",
     "ingredients": [
       "250 г фарша индейки или говядины",
       "2 картофелины",
@@ -2210,7 +2210,7 @@ const recipes=[
     "tags": [
       "Супы"
     ],
-    "photo": "https://images.pexels.com/photos/10948900/pexels-photo-10948900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "photo": "https://images.pexels.com/photos/9873798/pexels-photo-9873798.jpeg?auto=compress&cs=tinysrgb&w=900",
     "ingredients": [
       "250 г куриного филе",
       "2 картофелины",
@@ -2483,7 +2483,7 @@ const recipes=[
     "tags": [
       "Пироги и выпечка"
     ],
-    "photo": "https://images.pexels.com/photos/5852250/pexels-photo-5852250.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "photo": "https://images.pexels.com/photos/7368070/pexels-photo-7368070.jpeg?auto=compress&cs=tinysrgb&w=900",
     "ingredients": [
       "2 яблока",
       "2 яйца",
