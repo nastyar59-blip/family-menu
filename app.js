@@ -4,7 +4,7 @@ const recipes=[
     "name": "Домашние куриные наггетсы",
     "category": "Ужин",
     "time": 30,
-    "photo": "https://images.unsplash.com/photo-1562967916-eb82221dfb92?w=900",
+    "photo": "https://emilyquickdinners.com/wp-content/uploads/2025/04/Homemade-Chicken-Nuggets-Recipe-1.jpg",
     "ingredients": [
       "500 г куриного филе",
       "1 яйцо",
@@ -61,7 +61,7 @@ const recipes=[
     "name": "Домашняя шаверма с курицей",
     "category": "Ужин",
     "time": 30,
-    "photo": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=900",
+    "photo": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/shawerma_sandwich.jpg",
     "ingredients": [
       "400 г куриного филе",
       "2 тонких лаваша",
@@ -89,7 +89,7 @@ const recipes=[
     "name": "Куриные кебабы",
     "category": "Ужин",
     "time": 30,
-    "photo": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=900",
+    "photo": "https://media-assets.swiggy.com/swiggy/image/upload/f_auto%2Cq_auto%2Cfl_lossy/gczcwkrhgspncuububvv",
     "ingredients": [
       "500 г куриного фарша",
       "1 маленькая луковица",
@@ -116,7 +116,7 @@ const recipes=[
     "name": "Паста с курицей в сливочном соусе",
     "category": "Обед",
     "time": 25,
-    "photo": "https://images.unsplash.com/photo-1555949258-eb67b1ef0ce5?w=900",
+    "photo": "https://images.deliveryhero.io/image/fd-pk/Products/12237500.jpg?height=393.75&width=393.75",
     "ingredients": [
       "300 г пасты",
       "300 г куриного филе",
@@ -143,7 +143,7 @@ const recipes=[
     "name": "Сырники",
     "category": "Завтрак",
     "time": 25,
-    "photo": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900",
+    "photo": "https://images.pexels.com/photos/15435101/pexels-photo-15435101.jpeg?auto=compress&cs=tinysrgb&w=900",
     "ingredients": [
       "400 г творога",
       "1 яйцо",
@@ -171,7 +171,7 @@ const recipes=[
     "name": "Банановые оладьи",
     "category": "Завтрак",
     "time": 15,
-    "photo": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=900",
+    "photo": "https://kenh14cdn.com/2017/banh-sp1-1490839875930.jpeg",
     "ingredients": [
       "1 спелый банан",
       "1 яйцо",
@@ -198,7 +198,7 @@ const recipes=[
     "name": "Омлет с сыром",
     "category": "Завтрак",
     "time": 12,
-    "photo": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=900",
+    "photo": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/cheese_omelet.jpg",
     "ingredients": [
       "3 яйца",
       "50 мл молока",
@@ -250,7 +250,7 @@ const recipes=[
     "name": "Творожная запеканка",
     "category": "Завтрак",
     "time": 45,
-    "photo": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900",
+    "photo": "https://praleska.eu/content/recipes/2023-07-07-russian-cottage--cheese-zapekanka/how-to-step/1/Slice-of-cottage-cheese-pie.webp",
     "ingredients": [
       "500 г творога",
       "2 яйца",
@@ -306,7 +306,7 @@ const recipes=[
     "category": "Завтрак",
     "slot": "Завтрак",
     "time": 15,
-    "photo": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=900",
+    "photo": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/cheese_omelet.jpg",
     "ingredients": [
       "3 яйца",
       "40 мл молока",
@@ -332,7 +332,7 @@ const recipes=[
     "category": "Завтрак",
     "slot": "Завтрак",
     "time": 20,
-    "photo": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=900",
+    "photo": "https://enmicocina.com/api/media/file/pancakes-con-pera-y-clavo.jpg",
     "ingredients": [
       "1 яблоко",
       "1 яйцо",
@@ -386,7 +386,7 @@ const recipes=[
     "category": "Завтрак",
     "slot": "Завтрак",
     "time": 30,
-    "photo": "https://images.unsplash.com/photo-1517673132405-a56a62b18caf?w=900",
+    "photo": "https://tastychuck.com/cdn-cgi/image/fit%3Dcontain%2Cwidth%3D768%2Cquality%3D80%2Cformat%3Dauto/assets/images/1763480859455-dto41qb6.webp",
     "ingredients": [
       "120 г овсяных хлопьев",
       "1 банан",
@@ -415,7 +415,7 @@ const recipes=[
     "category": "Обед",
     "slot": "Обед",
     "time": 40,
-    "photo": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=900",
+    "photo": "https://itsonly.recipes/images/recipeimages/creamy-mushroom-beef-stroganoff.webp",
     "ingredients": [
       "500 г постной говядины",
       "1 луковица",
@@ -444,7 +444,7 @@ const recipes=[
     "category": "Обед",
     "slot": "Обед",
     "time": 35,
-    "photo": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=900",
+    "photo": "https://images.mrcook.app/recipe-image/0190f42b-b62d-7ca9-b035-61cef8b860bb?cacheKey=U3VuLCAxMiBKYW4gMjAyNSAwMzozODoyNCBHTVQ%3D",
     "ingredients": [
       "350 г куриного филе",
       "150 г риса",
@@ -472,7 +472,7 @@ const recipes=[
     "category": "Обед",
     "slot": "Обед",
     "time": 40,
-    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?w=900",
+    "photo": "https://images.unsplash.com/photo-1516684732162-798a0062be99?w=900",
     "ingredients": [
       "400 г нежирного фарша",
       "250 г капусты",
@@ -501,7 +501,7 @@ const recipes=[
     "category": "Обед",
     "slot": "Обед",
     "time": 35,
-    "photo": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=900",
+    "photo": "https://24tv.ua/resources/photos/news/202111/1800361_15373372.jpg?202111104459=&fit=cover%27&h=878&output=webp&w=1262",
     "ingredients": [
       "450 г куриного фарша",
       "1 яйцо",
@@ -529,7 +529,7 @@ const recipes=[
     "category": "Обед",
     "slot": "Обед",
     "time": 35,
-    "photo": "https://images.unsplash.com/photo-1529694157872-4e0c0f3b238b?w=900",
+    "photo": "https://itsonly.recipes/images/recipeimages/hearty-beef-patties-with-rich-onion-gravy.webp",
     "ingredients": [
       "500 г нежирного говяжьего фарша",
       "½ луковицы",
@@ -584,7 +584,7 @@ const recipes=[
     "category": "Полдник",
     "slot": "Полдник",
     "time": 30,
-    "photo": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=900",
+    "photo": "https://www.vecernji.hr/media/img/ce/bb/f55b0df5d71b191f21d9.jpeg",
     "ingredients": [
       "200 г творога",
       "1 яйцо",
@@ -688,7 +688,7 @@ const recipes=[
     "category": "Ужин",
     "slot": "Ужин",
     "time": 25,
-    "photo": "https://images.unsplash.com/photo-1618040996337-56904b7850b9?w=900",
+    "photo": "https://cuisinegenial.com/assets/images/cheesy-chicken-quesadillas-weeknight-hero.jpg",
     "ingredients": [
       "300 г куриного филе",
       "3 тортильи",
@@ -715,7 +715,7 @@ const recipes=[
     "category": "Ужин",
     "slot": "Ужин",
     "time": 30,
-    "photo": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=900",
+    "photo": "https://lilicooks.com/assets/images/1754832657697-mi7ob5ze.webp",
     "ingredients": [
       "400 г куриного филе",
       "50 г сыра",
@@ -769,7 +769,7 @@ const recipes=[
     "category": "Ужин",
     "slot": "Ужин",
     "time": 25,
-    "photo": "https://images.unsplash.com/photo-1534352956036-cd81e27dd615?w=900",
+    "photo": "https://veloerp.com/uploads/img/1778921941_chicken-fajitas-recipe-36-2.jpg",
     "ingredients": [
       "400 г куриного филе",
       "1 сладкий перец",
@@ -797,7 +797,7 @@ const recipes=[
     "category": "Ужин",
     "slot": "Ужин",
     "time": 35,
-    "photo": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=900",
+    "photo": "https://24tv.ua/resources/photos/news/202111/1800361_15373372.jpg?202111104459=&fit=cover%27&h=878&output=webp&w=1262",
     "ingredients": [
       "450 г нежирного говяжьего фарша",
       "80 г моцареллы",
@@ -825,7 +825,7 @@ const recipes=[
     "category": "Ужин",
     "slot": "Ужин",
     "time": 35,
-    "photo": "https://images.unsplash.com/photo-1562967916-eb82221dfb92?w=900",
+    "photo": "https://emilyquickdinners.com/wp-content/uploads/2025/04/Homemade-Chicken-Nuggets-Recipe-1.jpg",
     "ingredients": [
       "400 г куриного филе",
       "500 г картофеля",
@@ -936,7 +936,7 @@ const recipes=[
     "category": "Ужин",
     "slot": "Ужин",
     "time": 30,
-    "photo": "https://images.unsplash.com/photo-1529694157872-4e0c0f3b238b?w=900",
+    "photo": "https://itsonly.recipes/images/recipeimages/hearty-beef-patties-with-rich-onion-gravy.webp",
     "ingredients": [
       "450 г куриного фарша",
       "150 г кабачка",
@@ -963,7 +963,7 @@ const recipes=[
     "category": "Ужин",
     "slot": "Ужин",
     "time": 55,
-    "photo": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=900",
+    "photo": "https://myhomemaderecipe.com/assets/images/Delicious-Beef-Stuffed-Zucchini-Boats-hero.jpg",
     "ingredients": [
       "4 сладких перца",
       "400 г говяжьего фарша",
@@ -1187,7 +1187,7 @@ const recipes=[
       "Завтрак"
     ],
     "time": 25,
-    "photo": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=900",
+    "photo": "https://imag.bonviveur.com/huevos-al-horno.jpg",
     "ingredients": [
       "4 яйца",
       "50 мл молока",
@@ -1214,7 +1214,7 @@ const recipes=[
       "Завтрак"
     ],
     "time": 15,
-    "photo": "https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=900",
+    "photo": "https://kenh14cdn.com/2017/banh-sp1-1490839875930.jpeg",
     "ingredients": [
       "4 ломтика тостового хлеба",
       "2 яйца",
@@ -1240,7 +1240,7 @@ const recipes=[
       "Завтрак"
     ],
     "time": 20,
-    "photo": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=900",
+    "photo": "https://images.pexels.com/photos/15435101/pexels-photo-15435101.jpeg?auto=compress&cs=tinysrgb&w=900",
     "ingredients": [
       "200 г творога",
       "2 яйца",
@@ -1319,7 +1319,7 @@ const recipes=[
       "Завтрак"
     ],
     "time": 12,
-    "photo": "https://images.unsplash.com/photo-1517673132405-a56a62b18caf?w=900",
+    "photo": "https://tastychuck.com/cdn-cgi/image/fit%3Dcontain%2Cwidth%3D768%2Cquality%3D80%2Cformat%3Dauto/assets/images/1763480859455-dto41qb6.webp",
     "ingredients": [
       "60 г овсяных хлопьев",
       "200 мл молока или воды",
@@ -1345,7 +1345,7 @@ const recipes=[
       "Обед"
     ],
     "time": 40,
-    "photo": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=900",
+    "photo": "https://itsonly.recipes/images/recipeimages/hearty-beef-patties-with-rich-onion-gravy.webp",
     "ingredients": [
       "450 г говяжьего фарша",
       "½ луковицы",
@@ -1373,7 +1373,7 @@ const recipes=[
       "Обед"
     ],
     "time": 35,
-    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?w=900",
+    "photo": "https://hips.hearstapps.com/hmg-prod/images/chicken-noodle-soup-lead-644c2bec7f4e6.jpg?crop=0.6666666666666667xw%3A1xh%3Bcenter",
     "ingredients": [
       "300 г куриного филе",
       "1 морковь",
@@ -1401,7 +1401,7 @@ const recipes=[
       "Обед"
     ],
     "time": 50,
-    "photo": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=900",
+    "photo": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/beef_stew_with_rice.jpg",
     "ingredients": [
       "400 г постной говядины",
       "120 г риса",
@@ -1457,7 +1457,7 @@ const recipes=[
       "Обед"
     ],
     "time": 35,
-    "photo": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=900",
+    "photo": "https://24tv.ua/resources/photos/news/202111/1800361_15373372.jpg?202111104459=&fit=cover%27&h=878&output=webp&w=1262",
     "ingredients": [
       "400 г говяжьего фарша",
       "80 г готового риса",
@@ -1485,7 +1485,7 @@ const recipes=[
       "Обед"
     ],
     "time": 35,
-    "photo": "https://images.unsplash.com/photo-1516684732162-798a0062be99?w=900",
+    "photo": "https://images.news.ru/2026/01/28/GyHzLJHJkfGO2kun0KteChW2zyHn07W0cDuxqIsW_1200.jpg",
     "ingredients": [
       "350 г куриного филе",
       "1 кабачок",
@@ -1540,7 +1540,7 @@ const recipes=[
       "Обед"
     ],
     "time": 30,
-    "photo": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=900",
+    "photo": "https://images.mrcook.app/recipe-image/0190f42b-b62d-7ca9-b035-61cef8b860bb?cacheKey=U3VuLCAxMiBKYW4gMjAyNSAwMzozODoyNCBHTVQ%3D",
     "ingredients": [
       "300 г куриного филе",
       "150 г риса",
@@ -1617,7 +1617,7 @@ const recipes=[
       "Полдник"
     ],
     "time": 25,
-    "photo": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900",
+    "photo": "https://praleska.eu/content/recipes/2023-07-07-russian-cottage--cheese-zapekanka/how-to-step/1/Slice-of-cottage-cheese-pie.webp",
     "ingredients": [
       "200 г творога",
       "1 банан",
@@ -1668,7 +1668,7 @@ const recipes=[
       "Завтрак"
     ],
     "time": 30,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://so1.360tres.com/t01c5dc9aa638382715.png",
     "ingredients": [
       "100 г пшена",
       "200 г тыквы",
@@ -1693,7 +1693,7 @@ const recipes=[
       "Завтрак"
     ],
     "time": 20,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://24tv.ua/resources/photos/news/202410/2660492.jpg?fit=cover&h=730&output=webp&q=90&v=1728630455000&w=1300",
     "ingredients": [
       "1 морковь",
       "1 яйцо",
@@ -1719,7 +1719,7 @@ const recipes=[
       "Завтрак"
     ],
     "time": 20,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://imag.bonviveur.com/huevos-al-horno.jpg",
     "ingredients": [
       "3 яйца",
       "1 спелый помидор",
@@ -1744,7 +1744,7 @@ const recipes=[
       "Завтрак"
     ],
     "time": 30,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://www.vecernji.hr/media/img/ce/bb/f55b0df5d71b191f21d9.jpeg",
     "ingredients": [
       "1 небольшой кабачок",
       "2 яйца",
@@ -1770,7 +1770,7 @@ const recipes=[
       "Обед"
     ],
     "time": 40,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/chicken_and_rice_soup_with_carrots.jpg",
     "ingredients": [
       "300 г куриного филе",
       "2 ст. л. риса",
@@ -1797,7 +1797,7 @@ const recipes=[
       "Обед"
     ],
     "time": 35,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://itsonly.recipes/images/recipeimages/lentil-and-vegetable-soup.webp",
     "ingredients": [
       "150 г красной чечевицы",
       "1 морковь",
@@ -1823,7 +1823,7 @@ const recipes=[
       "Обед"
     ],
     "time": 35,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://24tv.ua/resources/photos/news/202111/1800361_15373372.jpg?202111104459=&fit=cover%27&h=878&output=webp&w=1262",
     "ingredients": [
       "400 г фарша индейки",
       "1 яйцо",
@@ -1849,7 +1849,7 @@ const recipes=[
       "Обед"
     ],
     "time": 45,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://images.lecker.de/hahnchen-zucchini-lasagne/1x1%2Cid%3D82adc9e1%2Cb%3Dlecker%2Cw%3D1600%2Ch%3D%2Cca%3D12.5%2C0%2C87.5%2C100%2Crm%3Dsk.jpeg",
     "ingredients": [
       "6 листов лазаньи",
       "250 г куриного фарша",
@@ -1877,7 +1877,7 @@ const recipes=[
       "Обед"
     ],
     "time": 70,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://recipescdn.b-cdn.net/zimage/recipes/batch_cook_friendly_beef_and_vegetable_stew_with_fresh_herbs__recipe_angle2.webp",
     "ingredients": [
       "500 г говядины для тушения",
       "2 картофеля",
@@ -1905,7 +1905,7 @@ const recipes=[
       "Обед"
     ],
     "time": 35,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://www.valio.fi/cdn-cgi/image/format%3Dauto/https%3A/cdn-wp.valio.fi/valio-wp-network/sites/2/2024/02/43415-zaatar-ahvenwallenberg-juuresmuhennos-1-1000x1000.jpeg",
     "ingredients": [
       "400 г филе белой рыбы без костей",
       "1 яйцо",
@@ -1931,7 +1931,7 @@ const recipes=[
       "Ужин"
     ],
     "time": 30,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://regaltoi.com/assets/images/1756552550506-afoi5vhv.jpg",
     "ingredients": [
       "400 г филе трески или хека",
       "1 кабачок",
@@ -1957,7 +1957,7 @@ const recipes=[
       "Ужин"
     ],
     "time": 40,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://myhomemaderecipe.com/assets/images/Delicious-Beef-Stuffed-Zucchini-Boats-hero.jpg",
     "ingredients": [
       "2 небольших кабачка",
       "300 г говяжьего фарша",
@@ -1984,7 +1984,7 @@ const recipes=[
       "Ужин"
     ],
     "time": 30,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://itsonly.recipes/images/recipeimages/hearty-beef-patties-with-rich-onion-gravy.webp",
     "ingredients": [
       "400 г фарша индейки",
       "1 яйцо",
@@ -2010,7 +2010,7 @@ const recipes=[
       "Ужин"
     ],
     "time": 35,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://upcdn.io/W142hmp/raw/uploads/2026/02/15/ai-generated-1771167503198.png",
     "ingredients": [
       "400 г куриного филе",
       "1 сладкий перец",
@@ -2036,7 +2036,7 @@ const recipes=[
       "Ужин"
     ],
     "time": 45,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://images.news.ru/2026/01/28/GyHzLJHJkfGO2kun0KteChW2zyHn07W0cDuxqIsW_1200.jpg",
     "ingredients": [
       "400 г куриного филе",
       "600 г картофеля",
@@ -2063,7 +2063,7 @@ const recipes=[
       "Ужин"
     ],
     "time": 45,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://images.unsplash.com/photo-1544025162-d76694265947?w=900",
     "ingredients": [
       "500 г говяжьего фарша",
       "1 морковь",
@@ -2090,7 +2090,7 @@ const recipes=[
       "Полдник"
     ],
     "time": 25,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/apple_oat_bars.jpg",
     "ingredients": [
       "1 яблоко",
       "120 г овсяных хлопьев",
@@ -2116,7 +2116,7 @@ const recipes=[
       "Полдник"
     ],
     "time": 20,
-    "photo": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900",
+    "photo": "https://enmicocina.com/api/media/file/pancakes-con-pera-y-clavo.jpg",
     "ingredients": [
       "1 мягкая груша",
       "1 яйцо",
